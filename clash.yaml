@@ -1,5 +1,33 @@
 proxies:
-- client-fingerprint: edge
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: .𖥔 ݁ ˖ִ🛸༄˖°. 1
+  network: tcp
+  port: 10457
+  reality-opts:
+    public-key: MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI
+    short-id: '4326'
+  server: 185.86.147.85
+  servername: ads.x5.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: f9688dcf-60d0-4a8d-8f2a-f3bdb401c198
+- client-fingerprint: safari
+  flow: ''
+  name: 🇦🇹 Austria 1
+  network: grpc
+  port: 9831
+  reality-opts:
+    public-key: bnRIb3Er1i-K6NGGByCO9UbGfOvu43ZoiK7ulPd1SzU
+    short-id: aa
+  server: 168.113.252.102
+  servername: dl.google.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: e460e7b2-a146-4468-87ed-52510b2caae6
+- client-fingerprint: ios
   flow: xtls-rprx-vision
   name: 🇨🇿 Czechia 1
   network: tcp
@@ -13,6 +41,20 @@ proxies:
   type: vless
   udp: true
   uuid: 1b7ee703-fa08-4305-8469-ae3e30e61e44
+- client-fingerprint: chrome
+  flow: ''
+  name: 🇨🇿 Czechia 2
+  network: grpc
+  port: 9892
+  reality-opts:
+    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
+    short-id: aabb
+  server: 45.132.177.60
+  servername: dl.google.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: e460e7b2-a146-4468-87ed-52510b2caae6
 - client-fingerprint: edge
   flow: ''
   name: 🇩🇰 Denmark 1
@@ -20,14 +62,14 @@ proxies:
   port: 9881
   reality-opts:
     public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
-    short-id: aabbccdd
+    short-id: aabb
   server: 176.108.250.213
   servername: dl.google.com
   tls: true
   type: vless
   udp: true
   uuid: e460e7b2-a146-4468-87ed-52510b2caae6
-- client-fingerprint: random
+- client-fingerprint: edge
   flow: xtls-rprx-vision
   name: 🇪🇪 Estonia 1
   network: tcp
@@ -41,35 +83,21 @@ proxies:
   type: vless
   udp: true
   uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-- client-fingerprint: firefox
-  flow: ''
-  name: 🇪🇪 Estonia 2
-  network: xhttp
-  port: 20001
-  reality-opts:
-    public-key: nF9ItO4OJ6i2jJ3rEWpsrQokMAp7rCaO5pGqLCS_bFs
-    short-id: ab465f2860d26fa9
-  server: 185.86.145.223
-  servername: ads.x5.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6b447dc7-6f6b-4ca8-9c0a-2845d677004c
-- client-fingerprint: random
-  flow: ''
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
   name: 🇫🇷 France 1
-  network: grpc
-  port: 9882
+  network: tcp
+  port: 443
   reality-opts:
-    public-key: bnRIb3Er1i-K6NGGByCO9UbGfOvu43ZoiK7ulPd1SzU
-    short-id: aa
-  server: 176.108.240.41
-  servername: dl.google.com
+    public-key: N1QBB-CAUDTDUnmAqXUY7MM82bCXPsgka6zlFzBGaTQ
+    short-id: ''
+  server: 82.202.183.4
+  servername: smart-api01.burevestnik.io
   tls: true
   type: vless
   udp: true
-  uuid: e460e7b2-a146-4468-87ed-52510b2caae6
-- client-fingerprint: firefox
+  uuid: 59c583be-e58b-4ca7-8fd3-23312c3ddf21
+- client-fingerprint: edge
   flow: ''
   name: 🇫🇷 France 2
   network: grpc
@@ -83,21 +111,7 @@ proxies:
   type: vless
   udp: true
   uuid: e460e7b2-a146-4468-87ed-52510b2caae6
-- client-fingerprint: firefox
-  flow: ''
-  name: 🇩🇪 Germany 1
-  network: grpc
-  port: 9871
-  reality-opts:
-    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
-    short-id: aabbccdd
-  server: 45.132.179.35
-  servername: dl.google.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: e460e7b2-a146-4468-87ed-52510b2caae6
-- client-fingerprint: random
+- client-fingerprint: edge
   flow: xtls-rprx-vision
   name: 🇮🇹 Italy 1
   network: tcp
@@ -111,79 +125,23 @@ proxies:
   type: vless
   udp: true
   uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-- client-fingerprint: firefox
-  flow: ''
-  name: 🇮🇹 Italy 2
-  network: grpc
-  port: 9871
-  reality-opts:
-    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
-    short-id: aa
-  server: 37.235.152.66
-  servername: dl.google.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: e460e7b2-a146-4468-87ed-52510b2caae6
-- client-fingerprint: chrome
-  flow: ''
-  name: 🇰🇿 Kazakhstan 1
-  network: grpc
-  port: 9882
-  reality-opts:
-    public-key: bnRIb3Er1i-K6NGGByCO9UbGfOvu43ZoiK7ulPd1SzU
-    short-id: aabb
-  server: 109.73.203.177
-  servername: dl.google.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: e460e7b2-a146-4468-87ed-52510b2caae6
-- client-fingerprint: chrome
+- client-fingerprint: ios
   flow: ''
   name: 🇱🇻 Latvia 1
   network: grpc
-  port: 9871
+  port: 9881
   reality-opts:
     public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
-    short-id: ''
-  server: 37.235.152.79
+    short-id: aabb
+  server: 176.108.245.21
   servername: dl.google.com
   tls: true
   type: vless
   udp: true
   uuid: e460e7b2-a146-4468-87ed-52510b2caae6
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇵🇱 Poland 1
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 8ixpAFsv9z1fGZwI0v1f7cCghzZ02Zx19nZNNSyhS3c
-    short-id: ec642685
-  server: 212.41.8.191
-  servername: pl3.flcplonnectius.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3aad695f-f521-4cf2-9c21-59531c70d591
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇵🇱 Poland 2
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 8ixpAFsv9z1fGZwI0v1f7cCghzZ02Zx19nZNNSyhS3c
-    short-id: ec642685
-  server: 212.41.8.191
-  servername: pl3.flcplonnectius.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: b3dce9c7-4ab8-4b59-a458-7c0a38f7dd43
 - client-fingerprint: edge
   flow: ''
-  name: 🇵🇱 Poland 3
+  name: 🇵🇱 Poland 1
   network: grpc
   port: 9892
   reality-opts:
@@ -195,34 +153,48 @@ proxies:
   type: vless
   udp: true
   uuid: e460e7b2-a146-4468-87ed-52510b2caae6
+- client-fingerprint: firefox
+  flow: ''
+  name: 🇷🇸 Serbia 1
+  network: grpc
+  port: 9889
+  reality-opts:
+    public-key: ycPIUcY6ci2yi7YA_OHc20e4gzxEdJTqpmeShxSuHRU
+    short-id: aa
+  server: 45.132.179.135
+  servername: dl.google.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: e460e7b2-a146-4468-87ed-52510b2caae6
 - client-fingerprint: safari
   flow: ''
   name: 🇸🇬 Singapore 1
-  network: grpc
+  network: tcp
   port: 443
   reality-opts:
-    public-key: PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU
-    short-id: d3bd772514c87d28
-  server: 717252g.nl8.h1clayd.click
-  servername: 717252g.nl8.h1clayd.click
+    public-key: 9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc
+    short-id: 2ca59bdc5121f921
+  server: 45.133.149.214
+  servername: 76574ct.nl8.h1clayd.click
   tls: true
   type: vless
   udp: true
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-- client-fingerprint: edge
-  flow: xtls-rprx-vision
+- client-fingerprint: firefox
+  flow: ''
   name: 🇸🇪 Sweden 1
   network: tcp
   port: 443
   reality-opts:
-    public-key: Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU
-    short-id: 305321c34191f1f3
-  server: 45.151.30.201
-  servername: fi2.stich.my
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+  server: 6d0d3ct.se1.h1clayd.click
+  servername: 6d0d3ct.se1.h1clayd.click
   tls: true
   type: vless
   udp: true
-  uuid: bbc8e4ce-0e3f-4ba7-b9b4-1d0ac34e83dc
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
 - client-fingerprint: edge
   flow: xtls-rprx-vision
   name: 🇸🇪 Sweden 2
@@ -237,7 +209,7 @@ proxies:
   type: vless
   udp: true
   uuid: bbc8e4ce-0e3f-4ba7-b9b4-1d0ac34e83dc
-- client-fingerprint: firefox
+- client-fingerprint: edge
   flow: ''
   name: 🇸🇪 Sweden 3
   network: grpc
@@ -252,20 +224,20 @@ proxies:
   udp: true
   uuid: e460e7b2-a146-4468-87ed-52510b2caae6
 - client-fingerprint: edge
-  flow: xtls-rprx-vision
+  flow: ''
   name: 🇸🇪 Sweden 4
-  network: tcp
-  port: 443
+  network: grpc
+  port: 9872
   reality-opts:
-    public-key: Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU
-    short-id: 305321c34191f1f3
-  server: 82.202.139.118
-  servername: fi2.stich.my
+    public-key: sm3E3hjmT6_Gmg_O9rBz4nfXYrHpnl6-LvcCp6T6_xc
+    short-id: aabbccdd
+  server: 45.132.179.172
+  servername: dl.google.com
   tls: true
   type: vless
   udp: true
-  uuid: e89502d5-32ba-4268-9f1e-595661f089db
-- client-fingerprint: random
+  uuid: e460e7b2-a146-4468-87ed-52510b2caae6
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 🇳🇱 The Netherlands 1
   network: tcp
@@ -279,7 +251,7 @@ proxies:
   type: vless
   udp: true
   uuid: 06ec3898-f952-52a5-8547-51ae1e6f0a62
-- client-fingerprint: ios
+- client-fingerprint: edge
   flow: xtls-rprx-vision
   name: 🇳🇱 The Netherlands 2
   network: tcp
@@ -293,7 +265,7 @@ proxies:
   type: vless
   udp: true
   uuid: 1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200
-- client-fingerprint: firefox
+- client-fingerprint: ios
   flow: xtls-rprx-vision
   name: 🇳🇱 The Netherlands 3
   network: tcp
@@ -307,7 +279,7 @@ proxies:
   type: vless
   udp: true
   uuid: 1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200
-- client-fingerprint: ios
+- client-fingerprint: edge
   flow: xtls-rprx-vision
   name: 🇳🇱 The Netherlands 4
   network: tcp
@@ -321,23 +293,9 @@ proxies:
   type: vless
   udp: true
   uuid: 1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200
-- client-fingerprint: ios
-  flow: ''
-  name: 🇳🇱 The Netherlands 5
-  network: xhttp
-  port: 12443
-  reality-opts:
-    public-key: kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10
-    short-id: f28145401b4f633a
-  server: 95.182.122.83
-  servername: ligastavok.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: c81b3391-7992-4db2-a705-d8ee1a2ac727
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 🇳🇱 The Netherlands 6
+  name: 🇳🇱 The Netherlands 5
   network: tcp
   port: 443
   reality-opts:
@@ -351,7 +309,7 @@ proxies:
   uuid: Fluffy_VPN-31IiMnqX
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 🇳🇱 The Netherlands 7
+  name: 🇳🇱 The Netherlands 6
   network: tcp
   port: 443
   reality-opts:
@@ -363,9 +321,9 @@ proxies:
   type: vless
   udp: true
   uuid: Fluffy_VPN-Oth8rOq3
-- client-fingerprint: firefox
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇳🇱 The Netherlands 8
+  name: 🇳🇱 The Netherlands 7
   network: tcp
   port: 443
   reality-opts:
@@ -377,37 +335,65 @@ proxies:
   type: vless
   udp: true
   uuid: Fluffy_VPN-zKZUa4Ie
-- client-fingerprint: chrome
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇳🇱 The Netherlands 8
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: ZzIetLcQtENjIXQ9XZqFo8p3J81p8Emj0wi51Uy07n8
+    short-id: ''
+  server: 72.56.38.83
+  servername: absolute-disaster.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: Fluffy_VPN-zKZUa4Ie
+- client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: 🇳🇱 The Netherlands 9
   network: tcp
-  port: 10457
+  port: 443
   reality-opts:
-    public-key: MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI
-    short-id: '4326'
-  server: 185.86.147.85
-  servername: ads.x5.ru
+    public-key: Im1i3eUtm7uDxUOA0rNWef9bILxsBvK_ElfejZTpQW0
+    short-id: ''
+  server: 72.56.4.84
+  servername: absolute-disaster.org
   tls: true
   type: vless
   udp: true
-  uuid: f9688dcf-60d0-4a8d-8f2a-f3bdb401c198
+  uuid: Fluffy_VPN-zKZUa4Ie
+- client-fingerprint: edge
+  flow: xtls-rprx-vision
+  name: 🇬🇧 United Kingdom 1
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: KL_OXi6x4KXO7T4xJGhA83SJtXyWXIbskbuGpIcefWY
+    short-id: 6a9539c48b9dbf87
+  server: 31b300t.nl18.h1clayd.click
+  servername: 31b300t.nl18.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
 - client-fingerprint: edge
   flow: ''
-  name: 🇬🇧 United Kingdom 1
+  name: 🇬🇧 United Kingdom 2
   network: grpc
-  port: 9881
+  port: 443
   reality-opts:
-    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
-    short-id: aabbccdd
-  server: 176.108.255.106
-  servername: dl.google.com
+    public-key: XlAgXmtfWd-q1ONGwuDdA4x7J3g_jHgqqPE1nK5f6D4
+    short-id: 12fc100d0217c44e
+  server: 9d8461g.nl18.h1clayd.click
+  servername: 9d8461g.nl18.h1clayd.click
   tls: true
   type: vless
   udp: true
-  uuid: e460e7b2-a146-4468-87ed-52510b2caae6
-- client-fingerprint: chrome
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+- client-fingerprint: ios
   flow: xtls-rprx-vision
-  name: 🇬🇧 United Kingdom 2
+  name: 🇬🇧 United Kingdom 3
   network: raw
   port: 443
   reality-opts:
@@ -419,15 +405,15 @@ proxies:
   type: vless
   udp: true
   uuid: 59c583be-e58b-4ca7-8fd3-23312c3ddf21
-- client-fingerprint: edge
+- client-fingerprint: firefox
   flow: ''
-  name: 🇬🇧 United Kingdom 3
+  name: 🇬🇧 United Kingdom 4
   network: grpc
   port: 9881
   reality-opts:
     public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
-    short-id: aabb
-  server: 176.108.244.186
+    short-id: aabbccdd
+  server: 176.108.255.106
   servername: dl.google.com
   tls: true
   type: vless
@@ -435,21 +421,21 @@ proxies:
   uuid: e460e7b2-a146-4468-87ed-52510b2caae6
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 🇺🇸 United States 2
+  name: 🌐 Anycast-IP 1
   network: tcp
   port: 443
   reality-opts:
-    public-key: Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU
-    short-id: 305321c34191f1f3
-  server: 83.166.238.5
-  servername: pl1.stich.my
+    public-key: bi6nc3_PcMa3ZxOkUH87JrRz8E7yiBJpv6Qnr46HCDY
+    short-id: 4098a82e9c343413
+  server: 159.194.213.167
+  servername: de.chick-chirik.com
   tls: true
   type: vless
   udp: true
-  uuid: f624ec4d-3a6e-4ef9-9409-089c5fa8b0b7
+  uuid: 69c46bb3-f4dd-4ee8-8dc3-6c17e6586624
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 🌐 Anycast-IP 1
+  name: 🌐 Anycast-IP 2
   network: tcp
   port: 443
   reality-opts:
@@ -461,51 +447,9 @@ proxies:
   type: vless
   udp: true
   uuid: 69c46bb3-f4dd-4ee8-8dc3-6c17e6586624
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🌐 Anycast-IP 2
-  network: tcp
-  port: 10490
-  reality-opts:
-    public-key: MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI
-    short-id: '4326'
-  server: 185.86.147.184
-  servername: ads.x5.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: 127d5b50-9705-416c-9cef-9149710a45e8
-- client-fingerprint: chrome
-  flow: ''
-  name: 🌐 Anycast-IP 3
-  network: xhttp
-  port: 20001
-  reality-opts:
-    public-key: kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10
-    short-id: f28145401b4f633a
-  server: sub-edge-05-1g.whitenw.net
-  servername: ligastavok.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: 67c3f089-46cb-4c09-b207-524aa3fd6625
-- client-fingerprint: chrome
-  flow: ''
-  name: 🌐 Anycast-IP 4
-  network: xhttp
-  port: 20001
-  reality-opts:
-    public-key: kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10
-    short-id: f28145401b4f633a
-  server: sub-edge-05-1g.whitenw.net
-  servername: ligastavok.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6cc984c7-dead-4c10-a600-6ef2c062b791
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 🌐 Anycast-IP 5
+  name: 🌐 Anycast-IP 3
   network: tcp
   port: 2101
   reality-opts:
@@ -519,7 +463,7 @@ proxies:
   uuid: 4e2534df-7edd-40a7-9da9-9e8eb80cd4e9
 - client-fingerprint: random
   flow: ''
-  name: 🌐 Anycast-IP 6
+  name: 🌐 Anycast-IP 4
   network: grpc
   port: 443
   reality-opts:
@@ -531,17 +475,3 @@ proxies:
   type: vless
   udp: true
   uuid: b85b6167-d401-40aa-aab8-5e8587ec371f
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🌐 Anycast-IP 7
-  network: tcp
-  port: 10490
-  reality-opts:
-    public-key: MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI
-    short-id: '4326'
-  server: 185.86.147.184
-  servername: ads.x5.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8328e61d-a855-46da-8b04-0a34e7d9558c
