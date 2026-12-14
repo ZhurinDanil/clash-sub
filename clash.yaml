@@ -1,19 +1,33 @@
 proxies:
-- client-fingerprint: ios
-  flow: ''
-  name: 🇩🇪 Germany 1
-  network: grpc
+- client-fingerprint: edge
+  flow: xtls-rprx-vision
+  name: .𖥔 ݁ ˖ִ🛸༄˖°. 1
+  network: raw
   port: 443
   reality-opts:
-    public-key: K42aHYxM9Lt1Tl4vF-OniHV5pNju-wnB_opA-hVihgs
-    short-id: '50'
-  server: test-bridge.tlsov.pro
-  servername: teamviewer.com
+    public-key: oVDRgxMPguk3QN2d2Zd4KMd3fywxyrntYEdDwmh84hQ
+    short-id: 52996439b5474f30
+  server: con-new.shop
+  servername: con-new.shop
   tls: true
   type: vless
   udp: true
-  uuid: 529c133c-46ff-4a47-ac8d-cdef2b300fb5
+  uuid: eba884db-243e-430e-b10f-4adb9dd632a5
 - client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇯🇵 Japan 1
+  network: tcp
+  port: 41448
+  reality-opts:
+    public-key: EbXSjwJKAI1cmU2TK3af62qS2k58x8Rnct1525c0m1I
+    short-id: 09f696119a54ea3c
+  server: 188.120.225.85
+  servername: www.booking.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3f65c8c2-43e1-4552-89f1-912fa683ad41
+- client-fingerprint: edge
   flow: ''
   name: 🇳🇴 Norway 1
   network: grpc
@@ -41,9 +55,51 @@ proxies:
   type: vless
   udp: true
   uuid: b6bb120a-b681-43a4-a454-f9e2dcb435e2
+- client-fingerprint: android
+  flow: xtls-rprx-vision
+  name: 🇳🇱 The Netherlands 1
+  network: tcp
+  port: 9444
+  reality-opts:
+    public-key: 2ozXu4u3iZrxa4WyDOqeXUVH6VBi49MtKorBEJ5vNzo
+    short-id: 09b77b6f501dc360
+  server: cdn1733.whitenetwork.cloud
+  servername: 82.202.158.192
+  tls: true
+  type: vless
+  udp: true
+  uuid: 730f321c-f68f-493a-bbf9-93e0debc36b1
+- client-fingerprint: edge
+  flow: xtls-rprx-vision
+  name: 🇳🇱 The Netherlands 2
+  network: tcp
+  port: 12598
+  reality-opts:
+    public-key: PAP10NLpy_4J_vf1CEtDuLJtce3pLSNhHLbuuAUXqBU
+    short-id: a1b2c3d4
+  server: yuiof-d.whitenw.net
+  servername: passport.yandex.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 730f321c-f68f-493a-bbf9-93e0debc36b1
 - client-fingerprint: edge
   flow: ''
   name: 🇹🇷 Turkey 1
+  network: xhttp
+  port: 443
+  reality-opts:
+    public-key: FxpBoFph9_zDrPXaJbHb-DF8Z2dfA1Yiz6_NGSpLUiI
+    short-id: c662ca5c26ebe0cc
+  server: 161.104.89.31
+  servername: turk-04.file-rkat.online
+  tls: true
+  type: vless
+  udp: true
+  uuid: b6bb120a-b681-43a4-a454-f9e2dcb435e2
+- client-fingerprint: edge
+  flow: ''
+  name: 🇹🇷 Turkey 2
   network: xhttp
   port: 443
   reality-opts:
@@ -55,3 +111,31 @@ proxies:
   type: vless
   udp: true
   uuid: b6bb120a-b681-43a4-a454-f9e2dcb435e2
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇺🇸 United States 1
+  network: tcp
+  port: 20360
+  reality-opts:
+    public-key: D0VJmmIifi3bUyMzYYNwEU0X28N4JK-jDAmCCf8hZEo
+    short-id: 26e2b503fada0e3a
+  server: web.belka.tv
+  servername: web.belka.tv
+  tls: true
+  type: vless
+  udp: true
+  uuid: 490fcb18-cefb-460e-845b-6806c043a527
+- client-fingerprint: edge
+  flow: xtls-rprx-vision
+  name: 🇺🇸 United States 2
+  network: tcp
+  port: 20360
+  reality-opts:
+    public-key: D0VJmmIifi3bUyMzYYNwEU0X28N4JK-jDAmCCf8hZEo
+    short-id: 26e2b503fada0e3a
+  server: 161.104.105.155
+  servername: web.belka.tv
+  tls: true
+  type: vless
+  udp: true
+  uuid: 490fcb18-cefb-460e-845b-6806c043a527
