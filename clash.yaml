@@ -1,19 +1,33 @@
 proxies:
 - client-fingerprint: chrome
-  flow: ''
+  flow: xtls-rprx-vision
   name: .𖥔 ݁ ˖ִ🛸༄˖°. 1
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 1zH3jRvgIcvJEdX_vel8C0FrmjCIBVGl5HI1-0_Ghi0
+    short-id: 4aedd39bbafa2957
+  server: 178.217.98.139
+  servername: dzen.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 31d645f1-1bda-455e-9d2d-28ab94ab2972
+- client-fingerprint: chrome
+  flow: ''
+  name: .𖥔 ݁ ˖ִ🛸༄˖°. 2
   network: xhttp
   port: 8443
   reality-opts:
     public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-    short-id: ''
-  server: r9.pythonmakemigreat.wiki
-  servername: stream.study.golangwikito.cfd
+    short-id: 40a4b9403abe554c
+  server: r7.pythonmakemigreat.wiki
+  servername: cdn.study.golangwikito.cfd
   tls: true
   type: vless
   udp: true
   uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-- client-fingerprint: chrome
+- client-fingerprint: firefox
   flow: ''
   name: 🇳🇴 Norway 1
   network: grpc
@@ -27,3 +41,17 @@ proxies:
   type: vless
   udp: true
   uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇳🇱 The Netherlands 1
+  network: raw
+  port: 3746
+  reality-opts:
+    public-key: B5GJzdp2Aj_6CaejIBBpAqbGxe8EBupTj1dbRErbOig
+    short-id: fc8ad4c8bcdf2be7
+  server: 194.135.23.156
+  servername: e4.vertexcdn.top
+  tls: true
+  type: vless
+  udp: true
+  uuid: 31d645f1-1bda-455e-9d2d-28ab94ab2972
