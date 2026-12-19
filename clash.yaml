@@ -1,21 +1,7 @@
 proxies:
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: .𖥔 ݁ ˖ִ🛸༄˖°. 1
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 1zH3jRvgIcvJEdX_vel8C0FrmjCIBVGl5HI1-0_Ghi0
-    short-id: 4aedd39bbafa2957
-  server: 178.217.98.139
-  servername: dzen.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: 31d645f1-1bda-455e-9d2d-28ab94ab2972
-- client-fingerprint: chrome
+- client-fingerprint: android
   flow: ''
-  name: .𖥔 ݁ ˖ִ🛸༄˖°. 2
+  name: .𖥔 ݁ ˖ִ🛸༄˖°. 1
   network: xhttp
   port: 8443
   reality-opts:
@@ -28,30 +14,44 @@ proxies:
   udp: true
   uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
 - client-fingerprint: firefox
-  flow: ''
-  name: 🇳🇴 Norway 1
-  network: grpc
-  port: 9881
-  reality-opts:
-    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
-    short-id: aabb
-  server: 176.108.243.97
-  servername: dl.google.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
-- client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 🇳🇱 The Netherlands 1
-  network: raw
-  port: 3746
+  name: 🇳🇴 Norway 1
+  network: tcp
+  port: 443
   reality-opts:
-    public-key: B5GJzdp2Aj_6CaejIBBpAqbGxe8EBupTj1dbRErbOig
-    short-id: fc8ad4c8bcdf2be7
-  server: 194.135.23.156
-  servername: e4.vertexcdn.top
+    public-key: 0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ
+    short-id: 80658c8c412c90a1
+  server: 176.108.248.3
+  servername: no1.nfnpx.online
   tls: true
   type: vless
   udp: true
-  uuid: 31d645f1-1bda-455e-9d2d-28ab94ab2972
+  uuid: bc91db10-1fa1-4af2-8210-19f289214eb1
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: 🇺🇸 United States 1
+  network: tcp
+  port: 22436
+  reality-opts:
+    public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
+    short-id: 0fce982486ad9e62
+  server: 136.234.21.166
+  servername: 8cc3e3t.us14.garnetvale.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+- client-fingerprint: edge
+  flow: ''
+  name: 🇺🇸 United States 2
+  network: xhttp
+  port: 31966
+  reality-opts:
+    public-key: NQftuZIhcIqhM3QEPY4ksWc00X2DJ0prVmm6uhu-a04
+    short-id: 36e91de6724a3911
+  server: 136.234.21.170
+  servername: 6891e2x.de26.hopnode.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: e839e9ec-3c06-5c17-80da-778be5299867
