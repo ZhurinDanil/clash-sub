@@ -1,15 +1,127 @@
 proxies:
-- client-fingerprint: chrome
-  flow: ''
-  name: 🇩🇪 Germany 1
-  network: xhttp
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇦🇹 Austria 1
+  network: tcp
   port: 443
   reality-opts:
-    public-key: R0z0ZRW9YQyxW7iiG0zZJRl5R_Ujr9NISD8UoCbc9D4
-    short-id: 74442fccfc
-  server: 185.149.240.133
-  servername: splcdn.sbp.vg
+    public-key: YtyQhU1Eb6cKRO52glMLVIchpUTVfQvZqQ2z48-0pFM
+    short-id: ''
+  server: 159.194.202.218
+  servername: node3.stopstars.sbs
   tls: true
   type: vless
   udp: true
-  uuid: 3b90c5a6-31f9-45e7-bcc3-e875221810a6
+  uuid: 12e533e2-acac-43f8-98b5-6e34bba02754
+- client-fingerprint: edge
+  flow: ''
+  name: 🇫🇮 Finland 1
+  network: grpc
+  port: 2443
+  reality-opts:
+    public-key: 3J5mYA5NziIVJi77fRsx9dZPYWzLkvaIz-cCdZQvhn8
+    short-id: ab90218fde328913
+  server: 168.113.255.225
+  servername: ru-cdn.cdn-ozon.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: de31cdec-e392-4e93-a174-c505666a587a
+- client-fingerprint: edge
+  flow: xtls-rprx-vision
+  name: 🇫🇮 Finland 2
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: mZjATY7nGyp_ikhe2PakXak5JWk2ORn9vl_lO2WpICs
+    short-id: ad0cb77acd87a7ca
+  server: 168.113.255.225
+  servername: ru-cdn.cdn-ozon.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: de31cdec-e392-4e93-a174-c505666a587a
+- client-fingerprint: android
+  flow: xtls-rprx-vision
+  name: 🇩🇪 Germany 1
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
+    short-id: a8
+  server: 189.74.106.100
+  servername: api.kieselgarten.top
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9449c892-2311-4027-904f-6e1d5d5cc5dd
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇩🇪 Germany 2
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
+    short-id: a8
+  server: 189.74.106.59
+  servername: api.kieselgarten.top
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9449c892-2311-4027-904f-6e1d5d5cc5dd
+- client-fingerprint: chrome
+  flow: ''
+  name: 🇳🇴 Norway 1
+  network: grpc
+  port: 9881
+  reality-opts:
+    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
+    short-id: aabb
+  server: 176.108.243.97
+  servername: dl.google.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+- client-fingerprint: android
+  flow: ''
+  name: 🇵🇱 Poland 1
+  network: xhttp
+  port: 48443
+  reality-opts:
+    public-key: lMz8cDvZOBoyGKV2hchOq6xUWeQss_-GDHSXp-HpPwE
+    short-id: 355f5ed0
+  server: in.pl2.chillguy.pro
+  servername: s1.pl2.chillguy.pro
+  tls: true
+  type: vless
+  udp: true
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+- client-fingerprint: android
+  flow: ''
+  name: 🇺🇸 United States 1
+  network: xhttp
+  port: 443
+  reality-opts:
+    public-key: r445h-YroH5eENllZFKxE6XndWGAc9SBPAzfyIHnajQ
+    short-id: 07b7580eec1fec3a
+  server: 93.184.168.41
+  servername: aiforchats.space
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1086ec0f-4a6e-4e65-b3ef-227210e3577e
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: 🌐 Anycast-IP 1
+  network: raw
+  port: 443
+  reality-opts:
+    public-key: 7MRwvMvlDcjZqfdbBmePpZI5WDEYgya1y_pOp7B9CDc
+    short-id: d0dc65ab94f5e69b
+  server: russianresell.bond
+  servername: russianresell.bond
+  tls: true
+  type: vless
+  udp: true
+  uuid: cb89fb81-3038-0001-b0f1-8ec3840dc489
