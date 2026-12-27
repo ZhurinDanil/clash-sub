@@ -1,19 +1,33 @@
 proxies:
 - client-fingerprint: android
-  flow: ''
-  name: 🇫🇮 Finland 1
-  network: grpc
+  flow: xtls-rprx-vision
+  name: 🇨🇿 Czechia 1
+  network: tcp
   port: 443
   reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    public-key: 56097xaK5LlaTn9q4TA0Ujn-BpCkOIOb57OVIQj3d0o
     short-id: ''
-  server: ss.u1.1tut1.click
-  servername: id.vk.com
+  server: 147.45.154.76
+  servername: pptest.userapi.com
   tls: true
   type: vless
   udp: true
-  uuid: 751e6033-f34a-4bb5-9319-ec74896fdceb
-- client-fingerprint: edge
+  uuid: 9f91e127-f8f3-49f6-80e9-4b3e6ecd7ca3
+- client-fingerprint: android
+  flow: xtls-rprx-vision
+  name: 🇨🇿 Czechia 2
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 56097xaK5LlaTn9q4TA0Ujn-BpCkOIOb57OVIQj3d0o
+    short-id: ''
+  server: 5.188.77.162
+  servername: pptest.userapi.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9f91e127-f8f3-49f6-80e9-4b3e6ecd7ca3
+- client-fingerprint: chrome
   flow: ''
   name: 🇳🇴 Norway 1
   network: grpc
@@ -27,45 +41,3 @@ proxies:
   type: vless
   udp: true
   uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
-- client-fingerprint: android
-  flow: ''
-  name: 🇳🇴 Norway 2
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-    short-id: ''
-  server: ns.u1.1tut1.click
-  servername: id.vk.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 751e6033-f34a-4bb5-9319-ec74896fdceb
-- client-fingerprint: android
-  flow: ''
-  name: 🇵🇱 Poland 1
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-    short-id: ''
-  server: pl.u1.1tut1.click
-  servername: id.vk.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 751e6033-f34a-4bb5-9319-ec74896fdceb
-- client-fingerprint: chrome
-  flow: ''
-  name: 🇺🇸 United States 1
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-    short-id: ''
-  server: us.u1.1tut1.click
-  servername: id.vk.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 751e6033-f34a-4bb5-9319-ec74896fdceb
