@@ -1,18 +1,4 @@
 proxies:
-- client-fingerprint: android
-  flow: xtls-rprx-vision
-  name: 🇫🇷 France 1
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: a8
-  server: loirepoint.top
-  servername: seinepacket.top
-  tls: true
-  type: vless
-  udp: true
-  uuid: 170d0174-8791-417e-b823-51509f8713d6
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 🇰🇿 Kazakhstan 1
@@ -27,3 +13,17 @@ proxies:
   type: vless
   udp: true
   uuid: 8c5fb9ca-8089-4f8a-b932-1917b02488f5
+- client-fingerprint: edge
+  flow: ''
+  name: 🇳🇴 Norway 1
+  network: grpc
+  port: 9881
+  reality-opts:
+    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
+    short-id: aabb
+  server: 176.108.243.97
+  servername: dl.google.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
