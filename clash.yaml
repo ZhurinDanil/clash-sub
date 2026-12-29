@@ -1,19 +1,5 @@
 proxies:
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇮🇷 Iran 1
-  network: tcp
-  port: 3443
-  reality-opts:
-    public-key: JyZzFyo8Q0xR7ikIv2eYtwRmsCxewm6PNCn3Cl5yFRI
-    short-id: e49ed1d0772c80c4
-  server: 192.144.12.70
-  servername: 192.144.12.70
-  tls: true
-  type: vless
-  udp: true
-  uuid: 72d45fd9-e0c3-43de-a5a1-fca2640f856c
-- client-fingerprint: edge
+- client-fingerprint: ios
   flow: ''
   name: 🇳🇴 Norway 1
   network: grpc
@@ -27,17 +13,17 @@ proxies:
   type: vless
   udp: true
   uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
-- client-fingerprint: firefox
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🌐 Anycast-IP 1
-  network: tcp
+  name: 🇳🇴 Norway 2
+  network: raw
   port: 443
   reality-opts:
-    public-key: -pCiiUtqBhNYnwH3Kj4TeybTiXJAMSAsUB_lV_3o3SU
-    short-id: 2ef05ac5
-  server: 213.171.24.2
-  servername: clr.mediagenering.online
+    public-key: WRCpRM5w6BgdgEcpezGM3j8X5N_vEEdAE1WAIJcpnVY
+    short-id: 607d81a7ac93f3d9
+  server: 85.249.128.34
+  servername: xd2.nimbus.by
   tls: true
   type: vless
   udp: true
-  uuid: a3226481-19b7-55e7-ad93-8aed599d1323
+  uuid: 3049b857-6869-401a-9e02-9b2b8e4562ff
