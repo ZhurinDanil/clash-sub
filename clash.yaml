@@ -1,5 +1,5 @@
 proxies:
-- client-fingerprint: ios
+- client-fingerprint: android
   flow: ''
   name: 🇳🇴 Norway 1
   network: grpc
@@ -13,3 +13,31 @@ proxies:
   type: vless
   udp: true
   uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+- client-fingerprint: android
+  flow: ''
+  name: 🇳🇱 The Netherlands 1
+  network: grpc
+  port: 20463
+  reality-opts:
+    public-key: aR89MATaMfe7ijGpzVOnxJew3DRWLxt13OXmdQsKsXU
+    short-id: ec8fbc6ab71c3221
+  server: 194.87.144.254
+  servername: skills.0x.no
+  tls: true
+  type: vless
+  udp: true
+  uuid: 805d681d-4f05-41eb-a0af-7c37a433505b
+- client-fingerprint: android
+  flow: xtls-rprx-vision
+  name: 🌐 Anycast-IP 1
+  network: raw
+  port: 9443
+  reality-opts:
+    public-key: hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc
+    short-id: a72e90b4
+  server: 185.86.147.85
+  servername: smotrim.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
