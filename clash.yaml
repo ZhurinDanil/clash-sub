@@ -1,5 +1,5 @@
 proxies:
-- client-fingerprint: android
+- client-fingerprint: edge
   flow: xtls-rprx-vision
   name: 🇩🇪 Germany 1
   network: tcp
@@ -13,3 +13,31 @@ proxies:
   type: vless
   udp: true
   uuid: b219ab9a-60c9-4a9f-8797-d062f4a5ef45
+- client-fingerprint: android
+  flow: xtls-rprx-vision
+  name: 🇳🇱 The Netherlands 1
+  network: raw
+  port: 20004
+  reality-opts:
+    public-key: kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10
+    short-id: f28145401b4f633a
+  server: 185.86.145.174
+  servername: ligastavok.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 02a30ec9-a2d9-427a-b827-7462bbb58d5c
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇳🇱 The Netherlands 2
+  network: raw
+  port: 20004
+  reality-opts:
+    public-key: kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10
+    short-id: f28145401b4f633a
+  server: 185.86.145.174
+  servername: ligastavok.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: a80edb3e-f93d-44f5-913a-fd49fcf80e18
